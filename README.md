@@ -1,2 +1,23 @@
 # secret-heart
 Secret Heart — Telegram Mini App
+SECRET HEART TERMINAL v1.0
+────────────────────────
+[ SYSTEM INITIALIZED ]
+[ CONNECTING TO HEART ]
+[ ENCRYPTED MESSAGE FOUND ]
+[ ACCESS GRANTED ]
+[■■□□□□□□□□] 20%
+READING HEART DATA...
+[■■■■■■□□□□] 60%
+UNLOCKING...
+[■■■■■■■■■■] 100%
+     TE AMO     TI AMO
+ I LOVE YOU  JE T'AIME  I LOVE YOU
+ICH LIEBE DICH  I LOVE YOU  TE QUIERO
+SARANGHAE  I LOVE YOU  WO AI NI  S'AGAPO
+  TE AMO  I LOVE YOU  JE T'AIME
+     ICH LIEBE DICH  TI AMO
+        I LOVE YOU
+          TE AMO
+            ♥
+THIS MESSAGE WAS CREATED JUST FOR YOU ♥
